@@ -1,0 +1,6 @@
+{
+  "name": "REHAN DUBAI — Football Match Analysis",
+  "description": "Single-page Telegram channel landing page for REHAN DUBAI football match analysis and updates with Meta Pixel conversion tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
